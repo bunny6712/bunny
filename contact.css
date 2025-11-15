@@ -1,0 +1,38 @@
+body{
+    background-image: url(penbg.jpg);
+    background-repeat: no-repeat;
+    background-size: 1370px 630px;
+}
+form{
+    width: 330px;
+    margin-right: 100px;
+    padding-left: 20px;
+}
+label{
+    font-size: 22px;
+    color: snow;
+    font-weight: bold;
+}
+input{
+    height: 35px;
+    width: 300px;
+    border-radius: 20px;
+}
+textarea{
+    height: 60px;
+    width: 300px;
+    border-radius: 20px;
+}
+button{
+    height: 40px;
+    width: 80px;
+    background-color: rgb(107, 0, 0);
+    color: rgb(182, 77, 182);
+    border-radius: 20px;
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: bold;
+}
